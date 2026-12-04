@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Run SolidWorks": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files\\SOLIDWORKS2022\\SOLIDWORKS\\SLDWORKS.exe"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+﻿{
+  "Plugins": [
+    {
+      "Name": "SIM Toolbox",
+      "Location": "C:\\PDM\\01 Engineering\\90 Systemdaten\\04 Addin\\SIM-ToolBox\\SIM.SolidWorks.ToolBox.dll"
+    }
+  ]
+}
